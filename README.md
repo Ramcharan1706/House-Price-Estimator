@@ -2,7 +2,7 @@
 
 A web-based House Price Estimation application built using Python and Django. The project aims to provide users with an accessible way to estimate residential property prices through a web interface.
 
-🌐 Live Demo: "House Price Estimator" (https://house-price-estimator-black.vercel.app/)
+🌐 Live Demo: "House Price Estimator" https://house-price-estimator-nux2.onrender.com
 
 📂 GitHub Repository: "House-Price-Estimator" (https://github.com/Ramcharan1706/House-Price-Estimator)
 
